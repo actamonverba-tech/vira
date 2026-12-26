@@ -1,0 +1,14 @@
+*{box-sizing:border-box}html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;background:#0e0c0d;color:#ddd5d2;font:19px/1.65 Georgia,"Noto Serif","Times New Roman",serif;overflow-wrap:break-word}
+main{max-width:36em;margin:0 auto;padding:24px 22px 72px}h1,h2,h3{font-weight:400;line-height:1.2;color:#f3eeec;text-wrap:balance}
+a{color:#ff7f7b;text-underline-offset:4px;text-decoration-thickness:1px}:focus-visible{outline:2px solid #ff7f7b;outline-offset:3px}
+.cover{position:relative;max-width:36em;margin:0 auto}.cover img{display:block;width:100%;height:min(82vh,900px);object-fit:cover;object-position:50% 20%}
+.cover div{position:absolute;inset:auto 0 0;padding:140px 22px 20px;background:linear-gradient(transparent,#0e0c0d 78%)}.cover h1{font-size:76px;margin:0;line-height:1}.cover p{margin:10px 0 0;color:#ff7f7b;font-style:italic;font-size:21px}.cover small{display:block;margin-top:12px;color:#a5999b;font-size:16px}
+.go{display:block;padding:15px 18px;border:1px solid #ff7f7b;text-decoration:none;color:#f3eeec;margin:0 0 12px}.go b{display:block;font-weight:400;color:#ff7f7b;font-size:16px}
+h2{font-size:30px;margin:38px 0 6px}h3{color:#ff7f7b;font-size:20px;margin:28px 0 4px}
+.t{display:flex;gap:14px;padding:9px 0;min-height:44px;color:#ddd5d2;text-decoration:none;align-items:baseline}.t b{flex:none;width:1.7em;text-align:right;font-weight:400;color:#8d8184}.t span{text-decoration:underline;text-decoration-color:#7d4442;text-underline-offset:4px}.t.here span{color:#ff7f7b}
+.top{display:flex;justify-content:space-between;font-size:16px}.top a{padding:10px 0;min-height:44px}
+header{text-align:center;padding:52px 0 40px}header i{color:#a5999b;font-size:17px}header h1{font-size:38px;margin:8px 0}
+article p{margin:0;text-indent:1.4em}article p.f{text-indent:0}.br{text-align:center;color:#c8322f;font-size:13px;margin:28px 0}
+details{border:1px solid #3a3234;margin:0 0 34px;font-size:16px;color:#a5999b}summary{padding:11px 16px;cursor:pointer;min-height:44px}details p{margin:0;padding:0 16px 14px}
+nav.end{display:grid;gap:12px;margin-top:56px}.w{padding:11px 0;border-top:1px solid #3a3234}.w b{display:block;font-weight:400;color:#f3eeec}.w a{display:inline-block;min-width:44px;padding:8px 6px 8px 0;color:#ddd5d2}.mute{color:#a5999b;font-size:17px}
