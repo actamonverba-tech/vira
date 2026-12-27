@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&display=swap");
 *{box-sizing:border-box}html{color-scheme:dark;-webkit-text-size-adjust:100%}
 body{margin:0;background:#0e0c0d;color:#ddd5d2;font:19px/1.65 Georgia,"Noto Serif","Times New Roman",serif;overflow-wrap:break-word}
 main{max-width:36em;margin:0 auto;padding:24px 22px 72px}h1,h2,h3{font-weight:400;line-height:1.2;color:#f3eeec;text-wrap:balance}
@@ -9,6 +10,10 @@ h2{font-size:30px;margin:38px 0 6px}h3{color:#ff7f7b;font-size:20px;margin:28px 
 .t{display:flex;gap:14px;padding:9px 0;min-height:44px;color:#ddd5d2;text-decoration:none;align-items:baseline}.t b{flex:none;width:1.7em;text-align:right;font-weight:400;color:#8d8184}.t span{text-decoration:underline;text-decoration-color:#7d4442;text-underline-offset:4px}.t.here span{color:#ff7f7b}
 .top{display:flex;justify-content:space-between;font-size:16px}.top a{padding:10px 0;min-height:44px}
 header{text-align:center;padding:52px 0 40px}header i{color:#a5999b;font-size:17px}header h1{font-size:38px;margin:8px 0}
-article p{margin:0;text-indent:1.4em}article p.f{text-indent:0}.br{text-align:center;color:#c8322f;font-size:13px;margin:28px 0}
+article p{margin:0;text-indent:1.4em}article p.f{text-indent:0}.br{font-size:0;height:2px;width:62px;margin:36px auto;background:repeating-linear-gradient(90deg,#e0262c 0 14px,transparent 14px 24px)}
 details{border:1px solid #3a3234;margin:0 0 34px;font-size:16px;color:#a5999b}summary{padding:11px 16px;cursor:pointer;min-height:44px}details p{margin:0;padding:0 16px 14px}
+article p.l{border-left:2px solid #7d4442;padding:0 0 .7em 20px;text-indent:0}
+h1,h2,.cover h1{font-family:"Shippori Mincho B1",Georgia,serif;font-weight:800}header h1{padding-bottom:18px;margin-bottom:12px;background:repeating-linear-gradient(90deg,#e0262c 0 11px,transparent 11px 17px) 50% 100%/96px 2px no-repeat}
+.ends{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px}.ends a{padding:10px 0;min-height:44px}
+@media(min-width:760px){.cover{max-width:none}.cover img{object-position:50% 24%}.cover div{padding-left:calc((100% - 36em)/2 + 22px);padding-right:22px}}
 nav.end{display:grid;gap:12px;margin-top:56px}.w{padding:11px 0;border-top:1px solid #3a3234}.w b{display:block;font-weight:400;color:#f3eeec}.w a{display:inline-block;min-width:44px;padding:8px 6px 8px 0;color:#ddd5d2}.mute{color:#a5999b;font-size:17px}
